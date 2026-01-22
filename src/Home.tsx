@@ -68,7 +68,7 @@ function Home() {
     <div className="bg-gray-100 min-h-screen  ">
       <h3 className="p-5 mt-[10px] m-3  text-xl font-bold">Latest Articles</h3>
       <div className="flex flex-col md:flex-row gap-5">
-        
+
       <ScrollArea className="h-[70vh] p-2 overflow-x-hidden">
         <div className="flex-1">
      
@@ -136,6 +136,9 @@ function Home() {
             </p>
           )}  
         </div>
+
+       
+         
       </div>
     </div>
   );

@@ -1,6 +1,7 @@
 import { GraduationCap } from 'lucide-react'
 import React from 'react'
 import { Button } from './components/ui/button'
+import AddBlog from './AddBlog'
 
 function Navbar() {
   return (
@@ -17,7 +18,8 @@ function Navbar() {
           <span>Job Board</span>
           <span>Points</span>
         </div>
-        <Button className='gap-20 p-3 text-xl cursor-pointer' >Create Blog</Button>
+        <AddBlog/>
+
     </div>
   )
 }
